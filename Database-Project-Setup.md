@@ -1,3 +1,4 @@
+FILE DA SCARICARE ED ESTRARRE
 [GENERALI CEE.zip](https://github.com/user-attachments/files/26405978/GENERALI.CEE.zip)
 
 ### 📥 Come importare il progetto su DBeaver
