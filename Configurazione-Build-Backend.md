@@ -1,5 +1,3 @@
-## Configurazione Build Backend (Maven)
-
 ### 1. Modifiche Preliminari (Pre-Build)
 Prima di lanciare le build, assicurati di aver sistemato i seguenti file:
 * **Pom del jib:** Modifica l'argomento sostituendo l'underscore con il trattino.
