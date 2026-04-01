@@ -1,5 +1,3 @@
-## Configurazione Build Frontend (Angular/NPM)
-
 ### 1. Risoluzione Errori di Autenticazione (Errore 401)
 Se durante i comandi `npm` ricevi errori di autorizzazione (401) o fallisce il download dai registry Azure/RGI, è necessario configurare l'autenticazione tramite VSTS.
 
