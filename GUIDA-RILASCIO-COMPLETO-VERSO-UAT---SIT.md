@@ -134,3 +134,15 @@ L'obiettivo è allineare gli ambienti ed eseguire il merge del codice verso i br
 Aggiornare alla nuova versione SNAPSHOT (es. da `1.14.19` a `1.14.20-SNAPSHOT`):
 ```bash
 mvn versions:set -DgenerateBackupPoms=false -DnewVersion="[VERSION+1]-SNAPSHOT" --settings ~/.m2/[SETTINGS].xml
+
+
+### 9.2 Allineamento Branch (testX -> devX)
+Eseguire le Pull Request di ritorno da testX a devX per i seguenti repo:
+
+iiab-hu-insurance
+
+iiab-hu-db
+
+iiab-hu-portal
+
+iiab-hu-pass-platform-batch
